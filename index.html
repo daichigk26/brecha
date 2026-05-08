@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brecha Digital | Instituto Tapachula A. C.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-inst">
+        <span>Instituto Tapachula A. C.</span>
+        <button onclick="showSlide('menu')" class="menu-btn">VOLVER AL ÍNDICE</button>
+    </nav>
+
+    <section class="page active" id="menu">
+        <div class="hero-header">
+            <h1 class="urgent">LA FRACTURA DIGITAL</h1>
+            <p class="main-sub">Análisis de los Capítulos 1, 2 y 3: Del Acceso a la Propuesta.</p>
+        </div>
+        
+        <div class="menu-grid">
+            <div class="card-link" onclick="showSlide('tema1')">
+                <span class="num">01</span>
+                <h3>Infraestructura</h3>
+                <p>Capítulo 1: El muro físico.</p>
+            </div>
+            <div class="card-link" onclick="showSlide('tema2')">
+                <span class="num">02</span>
+                <h3>Nativos Digitales</h3>
+                <p>Capítulo 2: El gran mito.</p>
+            </div>
+            <div class="card-link" onclick="showSlide('tema3')">
+                <span class="num">03</span>
+                <h3>Desigualdad Pedagógica</h3>
+                <p>Capítulo 3: El vacío docente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="tema1">
+        <div class="article-container">
+            <span class="tag">Capítulo 1: La Realidad Material</span>
+            <h2>El Muro de la Conectividad</h2>
+            <div class="img-header" style="background-image: url('https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');"></div>
+            
+            <div class="info-block warning">
+                <h3>¿Cómo saber si sufres de esto?</h3>
+                <ul>
+                    <li>Tu única conexión estable es mediante datos móviles costosos.</li>
+                    <li>Debes desplazarte a parques o plazas públicas para enviar tareas pesadas.</li>
+                    <li>La velocidad de tu red impide el uso de videollamadas o software en la nube (Saas).</li>
+                    <li>Compartes un solo dispositivo entre más de 3 integrantes de tu familia.</li>
+                </ul>
+            </div>
+
+            <div class="info-block">
+                <h3>La Causa Cruda</h3>
+                <p>La infraestructura en México es selectiva. Las empresas privadas solo invierten donde hay rentabilidad, dejando a las periferias y zonas rurales en un "apagón informativo" que el Estado no ha sabido cubrir con red pública real.</p>
+            </div>
+
+            <button class="btn-propuesta" onclick="showSlide('prop1')">VER PROPUESTA CONCRETA ↓</button>
+        </div>
+    </section>
+
+    <section class="page" id="prop1">
+        <div class="article-container">
+            <span class="tag">Acción Inmediata 01</span>
+            <h2>Nodos de Acceso Municipal</h2>
+            <div class="info-block solution">
+                <h3>Acciones Directas:</h3>
+                <p>1. <strong>Comodato de Equipos:</strong> Que el Instituto gestione préstamos de laptops de alto rendimiento para alumnos en riesgo.</p>
+                <p>2. <strong>Redes Mesh Comunitarias:</strong> Instalación de antenas repetidoras en colonias estratégicas para extender la red del Instituto a los hogares cercanos.</p>
+                <p>3. <strong>Tarifa Estudiantil:</strong> Subsidio directo al recibo de internet para familias de bajo ingreso comprobado.</p>
+            </div>
+            <button class="btn-return" onclick="showSlide('menu')">REGRESAR AL MENÚ</button>
+        </div>
+    </section>
+
+    <section class="page" id="tema2">
+        <div class="article-container">
+            <span class="tag">Capítulo 2: El Espejismo de la Habilidad</span>
+            <h2>Consumo no es Competencia</h2>
+            <div class="img-header" style="background-image: url('https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');"></div>
+            
+            <div class="info-block warning">
+                <h3>Identificación del Problema</h3>
+                <ul>
+                    <li>Pasas más de 5 horas en redes sociales pero no sabes usar Excel o gestores de bases de datos.</li>
+                    <li>No sabes distinguir entre una fuente de información científica y una noticia falsa (Fake News).</li>
+                    <li>Tu uso de la tecnología es 90% ocio y 10% productividad.</li>
+                </ul>
+            </div>
+
+            <div class="info-block">
+                <h3>La Causa</h3>
+                <p>El diseño adictivo de las plataformas actuales ha "secuestrado" la atención juvenil, alejándolos del potencial creativo y técnico de las computadoras para convertirlos en consumidores de algoritmos.</p>
+            </div>
+
+            <button class="btn-propuesta" onclick="showSlide('prop2')">VER PROPUESTA CONCRETA ↓</button>
+        </div>
+    </section>
+
+    <section class="page" id="prop2">
+        <div class="article-container">
+            <span class="tag">Acción Inmediata 02</span>
+            <h2>Alfabetización Funcional</h2>
+            <div class="info-block solution">
+                <h3>Acciones Directas:</h3>
+                <p>1. <strong>Laboratorios de Creación:</strong> Cambiar las clases de "Computación" por talleres de programación de APPs y edición de video profesional.</p>
+                <p>2. <strong>Cátedra de Pensamiento Crítico:</strong> Talleres obligatorios de verificación de hechos y seguridad digital (Ciberseguridad básica).</p>
+            </div>
+            <button class="btn-return" onclick="showSlide('menu')">REGRESAR AL MENÚ</button>
+        </div>
+    </section>
+
+    <section class="page" id="tema3">
+        <div class="article-container">
+            <span class="tag">Capítulo 3: El Vacío Pedagógico</span>
+            <h2>Docencia en la Incertidumbre</h2>
+            <div class="img-header" style="background-image: url('https://images.pexels.com/photos/5212339/pexels-photo-5212339.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');"></div>
+            
+            <div class="info-block warning">
+                <h3>¿Tu sistema sufre de esto?</h3>
+                <ul>
+                    <li>Tus profesores prohíben la IA o el internet en lugar de enseñar a usarlos.</li>
+                    <li>La enseñanza tecnológica se limita a transcribir textos en Word.</li>
+                    <li>No existe una plataforma digital unificada para seguimiento académico.</li>
+                </ul>
+            </div>
+
+            <div class="info-block">
+                <h3>El Análisis</h3>
+                <p>La brecha generacional entre alumnos y maestros crea un abismo donde la tecnología se ve como una amenaza al orden y no como un aliado. Muchos docentes carecen de las herramientas para guiar en entornos digitales complejos.</p>
+            </div>
+
+            <button class="btn-propuesta" onclick="showSlide('prop3')">VER PROPUESTA CONCRETA ↓</button>
+        </div>
+    </section>
+
+    <section class="page" id="prop3">
+        <div class="article-container">
+            <span class="tag">Acción Inmediata 03</span>
+            <h2>Actualización del Rol Docente</h2>
+            <div class="info-block solution">
+                <h3>Acciones Directas:</h3>
+                <p>1. <strong>Mentoría Inversa:</strong> Espacios donde alumnos avanzados capaciten a docentes en nuevas tendencias digitales.</p>
+                <p>2. <strong>Integración de IA:</strong> Capacitar a los maestros del Instituto para usar Inteligencia Artificial como tutor personalizado para cada estudiante.</p>
+                <p>3. <strong>Aulas Híbridas Reales:</strong> Equipamiento de cámaras y audio profesional para que la distancia no sea un impedimento de calidad.</p>
+            </div>
+            <button class="btn-return" onclick="showSlide('menu')">REGRESAR AL MENÚ</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <script src="script.js"></script>
+</body>
+</html>
